@@ -1,0 +1,23 @@
+{
+	"name": "template-discord-hono",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"cf-typegen": "wrangler types",
+		"lint": "biome check --write ./src"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.2.3",
+		"@cloudflare/vitest-pool-workers": "^0.8.19",
+		"discord-api-types": "^0.38.23",
+		"typescript": "^5.5.2",
+		"wrangler": "^4.34.0",
+		"@types/node": "^24.3.1"
+	},
+	"dependencies": {
+		"discord-hono": "^0.19.5"
+	}
+}
